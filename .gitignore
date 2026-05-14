@@ -1,0 +1,7 @@
+data/retail_nova.json
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+dist/
+.DS_Store

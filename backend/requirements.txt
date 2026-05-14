@@ -1,0 +1,3 @@
+# The demo server runs with Python's standard library.
+# Optional, when you want to replace the JSON fallback with live MySQL access:
+mysql-connector-python==9.1.0
